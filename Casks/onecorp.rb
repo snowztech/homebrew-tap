@@ -1,6 +1,6 @@
 cask "onecorp" do
-  version "0.1.13"
-  sha256 "986c4040f9fe49346850a1d6ba10eac3606c1d755234f10bff60513594913b36"
+  version "0.1.14"
+  sha256 "2cf3381a0cbeb05d94d3bd977418c8cbbc9df365846cca56a84f72eec855bb2d"
 
   url "https://github.com/snowztech/onecorp/releases/download/v#{version}/OneCorp.dmg"
   name "OneCorp"
