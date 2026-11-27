@@ -1,6 +1,6 @@
 cask "farol" do
-  version "0.71.0"
-  sha256 "7212b12ce9af5e5895450de12d78ca30302b3108f067223cd923d8bfa0186f96"
+  version "0.72.0"
+  sha256 "82c0ad29d0a2b0b2de557610fccb75d4887ec8cecba75fe3c748fb83699639ca"
 
   url "https://github.com/snowztech/farol/releases/download/v#{version}/Farol.dmg"
   name "Farol"
